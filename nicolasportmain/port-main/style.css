@@ -1,0 +1,158 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+}
+
+/* HEADER */
+header {
+    background: #222;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    animation: fadeInDown 1s ease;
+}
+
+/* NAVIGATION */
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Underline hover animation */
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #00adb5;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00adb5;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* CONTAINER */
+.container {
+    padding: 30px;
+    animation: fadeIn 1.5s ease;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card p{
+    margin-bottom: 10px;
+}
+
+.card img {
+    height: 25%;
+    width: 25%;
+    border-radius: 5px;
+}
+
+/* Card hover effect */
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* BUTTON */
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #00adb5;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Button hover */
+button:hover {
+    background: #007b80;
+    transform: scale(1.05);
+}
+
+/* INPUTS */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+/* Input focus animation */
+input:focus, textarea:focus {
+    border-color: #00adb5;
+    outline: none;
+    box-shadow: 0 0 5px #00adb5;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 12px;
+    background: #222;
+    color: white;
+    margin-top: 20px;
+}
+.hero-title {
+    font-size: 2.5rem;
+    animation: fadeIn 1.5s ease;
+}
+
+.hero-text {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    animation: fadeIn 2s ease;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
